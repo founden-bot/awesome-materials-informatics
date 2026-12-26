@@ -100,6 +100,7 @@ Contributions are very welcome - please follow the [guidelines](CONTRIBUTING.md)
 
 
 ## Machine-readable materials datasets
+* [Labweave Materials Testing and Nanofabrication Lab Directory](https://labweave.co/labs/commercial/materials-testing) - Open CC BY 4.0 dataset ([Zenodo DOI 10.5281/zenodo.25668798](https://doi.org/10.5281/zenodo.25668798)) and keyless MCP endpoint (`https://labweave.co/api/mcp`) indexing 306 US and European commercial testing labs (including 40 materials characterization and 32 nanofabrication labs) with published pricing, turnaround times, and ISO/ASTM standards.
 
 - [AFLOW](http://www.aflowlib.org) - Flow for Materials Discovery repository (_cf._ **AFLOW** framework).
 - [AgentFEM Material Loading Memory](https://huggingface.co/datasets/HaomingLuo/AgentFEM-Material-Loading-Memory) - Synthetic multiaxial stress-strain histories and internal-state labels for path-dependent constitutive learning, with documented training and evaluation roles (CC BY 4.0).
